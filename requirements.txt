@@ -1,0 +1,34 @@
+
+# ==========================================
+# KL-UHE: Knee Osteoarthritis Classification
+# Project Dependencies
+# ==========================================
+
+# Deep Learning
+torch>=2.1
+torchvision>=0.16
+
+# Data Processing
+numpy>=1.24
+pandas>=2.0
+
+# Image Processing
+opencv-python-headless>=4.8
+Pillow>=10.0
+
+# Machine Learning & Evaluation
+scikit-learn
+scipy
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Progress Monitoring
+tqdm
+
+# Web Application
+streamlit>=1.40
+
+# Notebook Utilities
+ipython
